@@ -1,0 +1,11 @@
+backend/myenv/
+frontend/myenv/
+backend/__pycache__
+dataset/
+backend/model/*.pkl
+
+backend/model/*.pkl
+dataset/
+__pycache__/
+backend/myenv/
+frontend/myenv/
