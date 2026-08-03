@@ -7,7 +7,7 @@ import pandas as pd
 basedir=os.path.dirname(__file__)
 
 # Ensure the model helper modules can be imported when loading the pickled pipeline.
-sys.path.insert(0, os.path.join(basedir, 'model'))
+sys.path.insert(0, basedir)
 
 model_path=os.path.join(basedir,"quora_final.pkl")
 with open(model_path,"rb") as f:

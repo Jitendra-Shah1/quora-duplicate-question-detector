@@ -1,7 +1,7 @@
 import requests
 import streamlit as st
 
-API_URL = "http://localhost:8000/predict"
+API_URL = "http://backend:8000/predict"
 
 st.set_page_config(page_title="Quora Duplicate Question Detector", page_icon="🔍")
 st.title("🔍 Quora Duplicate Question Detector")
