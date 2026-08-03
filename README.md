@@ -182,7 +182,6 @@ duplicate questions.
 
 ## 🚀 Further Improvements
 
-- Dockerize the backend and frontend, and deploy using `docker-compose`.
 - Deploy the app to a cloud platform for public access.
 - Explore transformer-based embeddings (e.g. BERT, Sentence-BERT) for
   better semantic similarity detection.
