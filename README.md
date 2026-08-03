@@ -18,6 +18,9 @@ quora_duplicate_question_detector/
 ├── dataset/
 │   └── questions.csv                   # Kaggle Quora Question Pairs dataset
 ├── backend/
+│   ├── Dockerfile                      # backend container definition
+│   ├── requirements.txt
+│   ├── main.py                         # FastAPI entrypoint
 │   ├── model/
 │   │   ├── __init__.py
 │   │   ├── feature_utils.py            # bundled copy for deployment
@@ -27,11 +30,14 @@ quora_duplicate_question_detector/
 │   │   ├── __init__.py
 │   │   ├── user_input.py               # request schema (Pydantic)
 │   │   └── response_verify.py          # response schema (Pydantic)
-│   ├── main.py                         # FastAPI app entrypoint
-│   └── requirements.txt
 ├── frontend/
-│   ├── app.py                          # Streamlit UI
-│   └── requirements.txt
+│   ├── Dockerfile                      # frontend container definition
+│   ├── requirements.txt
+│   └── app.py                          # Streamlit UI
+├── edit/
+│   ├── docker-compose.yml              # orchestrates backend + frontend
+│   ├── env.example                     # example environment variables
+│   └── notes.md                        # documentation for edits/config changes
 └── README.md
 ```
 
