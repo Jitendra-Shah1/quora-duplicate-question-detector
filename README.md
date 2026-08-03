@@ -34,11 +34,9 @@ quora_duplicate_question_detector/
 │   ├── Dockerfile                      # frontend container definition
 │   ├── requirements.txt
 │   └── app.py                          # Streamlit UI
-├── edit/
-│   ├── docker-compose.yml              # orchestrates backend + frontend
-│   ├── env.example                     # example environment variables
-│   └── notes.md                        # documentation for edits/config changes
+├── docker-compose.yml                  # orchestrates backend + frontend
 └── README.md
+
 ```
 
 ---
