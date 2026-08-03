@@ -14,9 +14,7 @@ quora_duplicate_question_detector/
 ├── notebooks/
 │   ├── Quora_Word2Vec_Full.ipynb
 │   ├── feature_utils.py
-│   └── word2vec_utils.py
-├── dataset/
-│   └── questions.csv                   # Kaggle Quora Question Pairs dataset
+│   └── word2vec_utils.py              
 ├── backend/
 │   ├── Dockerfile                      # backend container definition
 │   ├── requirements.txt
